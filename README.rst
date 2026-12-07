@@ -1,9 +1,18 @@
-CultureReset fork of `searxng/searxng <https://github.com/searxng/searxng>`__. A free, privacy-respecting metasearch engine that aggregates results from many search services.
+About this copy (CultureReset)
+==============================
+
+This is CultureReset's fork of `searxng/searxng <https://github.com/searxng/searxng>`__ (default branch ``master``). Upstream describes itself as: A free, privacy-respecting metasearch engine that aggregates results from many search services.
 
 - **Why it is here:** Source reference for the private search engine NODE uses.
 - **Does anything run from it:** No. NODE runs the official image, not a build of this fork.
-- **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+- **Sync state:** This copy branched from upstream commit ``ac11e14`` (2026-11-06). Upstream ``master`` now has 73 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
 - **License:** AGPL-3.0, from upstream. For updates and issues, use `upstream <https://github.com/searxng/searxng>`__.
+
+Changes made in this fork:
+
+- ``38a48f5`` (2026-11-11): Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed.
+
+Other CultureReset branches on this copy (not reviewed for this README): ``ai-stack-adapter-2026-11-07``.
 
 The upstream README follows unchanged.
 
